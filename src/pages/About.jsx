@@ -63,7 +63,7 @@ export default function About() {
               </div>
             ) : (
               <img
-                src="public\images\WhatsApp Image 2026-12-23 at 11.58.19 AM.jpeg"
+                src="./images/WhatsApp Image 2026-12-23 at 11.58.19 AM.jpeg"
                 alt={`${store.owner} — Owner of ${store.name}`}
                 onError={() => setNoOwnerPhoto(true)}
               />

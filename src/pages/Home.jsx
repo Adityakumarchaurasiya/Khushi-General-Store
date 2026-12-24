@@ -49,7 +49,7 @@ export default function Home() {
           ) : (
             <img
               className="photo"
-              src="public\images\Stylized General Store Shopkeeper Scene.png"
+              src="./images/Stylized General Store Shopkeeper Scene.png"
               alt={`Front of ${store.name} — ${store.owner} Kirana Dukan at ${store.address}`}
               onError={() => setNoPhoto(true)}
             />
